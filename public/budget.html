@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budget | Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="budget">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <h1>Budget</h1>
+      <span class="user-chip" id="userChip"></span>
+    </header>
+
+    <div class="content">
+      <p class="page-intro">Budget for <strong id="bMonth"></strong>. You get a warning at 80% and again when you cross 100%.</p>
+
+      <div class="grid stats">
+        <div class="card stat"><div class="label">Monthly budget</div><div class="value" id="bBudget">₹0.00</div></div>
+        <div class="card stat"><div class="label">Amount spent</div><div class="value" id="bSpent">₹0.00</div></div>
+        <div class="card stat"><div class="label">Amount remaining</div><div class="value" id="bRemain">₹0.00</div></div>
+      </div>
+
+      <div class="card" style="margin-bottom:18px">
+        <h2>Budget usage</h2>
+        <div class="progress" id="bBar"><span></span></div>
+        <div class="muted" id="bPct"></div>
+        <div class="alert ok" id="bAlert"></div>
+      </div>
+
+      <div class="grid two">
+        <div class="card">
+          <h2>Set monthly budget</h2>
+          <form id="budForm" novalidate>
+            <div class="field">
+              <label for="budInput">Budget amount (₹)</label>
+              <input type="number" id="budInput" min="1" step="1">
+              <span class="error" id="budErr"></span>
+            </div>
+            <div class="btn-row"><button class="btn" type="submit">Save Budget</button></div>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Spending by category</h2>
+          <div id="bCatList"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

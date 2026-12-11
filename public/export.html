@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Export / Backup | Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="export">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <h1>Export / Backup</h1>
+      <span class="user-chip" id="userChip"></span>
+    </header>
+
+    <div class="content">
+      <p class="page-intro" id="countInfo"></p>
+
+      <div class="grid two">
+        <div class="card">
+          <h2>📄 Export to CSV</h2>
+          <p class="muted">Download your full expense history for Excel, Google Sheets or other tools.</p>
+          <div class="btn-row"><button class="btn" id="btnCsv">Download CSV</button></div>
+        </div>
+
+        <div class="card">
+          <h2>💾 Backup</h2>
+          <p class="muted">Save a JSON backup file of all expenses and your budget.</p>
+          <div class="btn-row"><button class="btn" id="btnBackup">Download Backup</button></div>
+        </div>
+
+        <div class="card">
+          <h2>♻️ Restore</h2>
+          <p class="muted">Restore from a backup file, or undo your last change using the automatic backup.</p>
+          <div class="field" style="margin-top:12px">
+            <label for="restoreFile">Backup file (.json)</label>
+            <input type="file" id="restoreFile" accept=".json,application/json">
+          </div>
+          <div class="btn-row"><button class="btn secondary" id="btnRestoreAuto">Restore previous version</button></div>
+        </div>
+
+        <div class="card">
+          <h2>🗑️ Clear data</h2>
+          <p class="muted">Remove all expenses from this browser. The previous data is kept once, so you can still undo.</p>
+          <div class="btn-row"><button class="btn danger" id="btnClear">Clear all expenses</button></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

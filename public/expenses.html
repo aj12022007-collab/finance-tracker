@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expenses | Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="expenses">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <h1>Expenses</h1>
+      <span class="user-chip" id="userChip"></span>
+    </header>
+
+    <div class="content">
+      <div class="card">
+        <h2>Search &amp; filter</h2>
+        <div class="filters">
+          <div class="field"><label for="q">Keyword</label><input type="search" id="q" placeholder="Search description..."></div>
+          <div class="field"><label for="fCatSel">Category</label><select id="fCatSel"></select></div>
+          <div class="field"><label for="dFrom">From date</label><input type="date" id="dFrom"></div>
+          <div class="field"><label for="dTo">To date</label><input type="date" id="dTo"></div>
+          <div class="field"><label for="minA">Min amount</label><input type="number" id="minA" min="0" placeholder="0"></div>
+          <div class="field"><label for="maxA">Max amount</label><input type="number" id="maxA" min="0" placeholder="Any"></div>
+          <button class="btn secondary" id="resetBtn" type="button">Reset</button>
+        </div>
+
+        <div class="result-info"><span id="resultInfo"></span><strong id="totalInfo"></strong></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Date</th><th>Description</th><th>Category</th><th class="num">Amount</th><th class="num">Actions</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <div class="btn-row"><a class="btn" href="add-expense.html">➕ Add Expense</a></div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

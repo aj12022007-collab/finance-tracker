@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports | Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="reports">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <h1>Reports</h1>
+      <span class="user-chip" id="userChip"></span>
+    </header>
+
+    <div class="content">
+      <div class="field" style="max-width:260px">
+        <label for="monthSel">Report month</label>
+        <select id="monthSel"></select>
+      </div>
+
+      <div class="grid stats">
+        <div class="card stat accent"><div class="label">Total spent</div><div class="value" id="rTotal">₹0.00</div></div>
+        <div class="card stat"><div class="label">Transactions</div><div class="value" id="rCount">0</div></div>
+        <div class="card stat"><div class="label">Average transaction</div><div class="value" id="rAvg">₹0.00</div></div>
+      </div>
+
+      <div class="grid two">
+        <div class="card stat">
+          <div class="label">Largest expense</div>
+          <div class="value" id="rHigh">—</div>
+          <div class="sub" id="rHighSub">No data</div>
+        </div>
+        <div class="card stat">
+          <div class="label">Smallest expense</div>
+          <div class="value" id="rLow">—</div>
+          <div class="sub" id="rLowSub">No data</div>
+        </div>
+      </div>
+
+      <div class="grid two">
+        <div class="card">
+          <h2>Category breakdown</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Category</th><th class="num">Amount</th><th class="num">Share</th></tr></thead>
+              <tbody id="catTable"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Spending by category</h2>
+          <div class="chart-box"><canvas id="catBarChart"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Monthly spending trend</h2>
+        <div class="chart-box"><canvas id="trendChart"></canvas></div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

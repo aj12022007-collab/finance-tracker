@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About / Help | Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <h1>About / Help</h1>
+      <span class="user-chip" id="userChip"></span>
+    </header>
+
+    <div class="content">
+      <div class="card" style="margin-bottom:18px">
+        <h2>About the project</h2>
+        <p>The Personal Finance Tracker is a web application that consolidates expense entry, categorization and budget monitoring in one browser interface. It was enhanced from a terminal-based project and keeps all its core features: validation, budgets, reports, CSV export and backups.</p>
+        <p class="muted" style="margin-top:10px">Built with HTML5, CSS3 and JavaScript (frontend), with a Flask and SQLite backend for accounts and data, and Chart.js for charts.</p>
+      </div>
+
+      <div class="card" style="margin-bottom:18px">
+        <h2>Major modules</h2>
+        <div class="module-grid">
+          <div class="card"><h3>Expense</h3><p class="muted">Add, edit, delete and validate records.</p></div>
+          <div class="card"><h3>Category</h3><p class="muted">Group and summarize spending.</p></div>
+          <div class="card"><h3>Budget</h3><p class="muted">Monthly limit and overspend warnings.</p></div>
+          <div class="card"><h3>Reports</h3><p class="muted">Totals, averages, trends and charts.</p></div>
+          <div class="card"><h3>Search &amp; Filter</h3><p class="muted">Keyword, category, date and amount.</p></div>
+          <div class="card"><h3>Storage &amp; Export</h3><p class="muted">Backup, restore and CSV download.</p></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:18px">
+        <h2>How to use</h2>
+        <ol class="help-list">
+          <li>Open <strong>Add Expense</strong> and fill in the date, amount, category and description.</li>
+          <li>Check <strong>Expenses</strong> to search, filter, edit or delete any record.</li>
+          <li>Set your monthly limit on the <strong>Budget</strong> page and watch the warnings.</li>
+          <li>See totals, averages and trends on <strong>Reports</strong>.</li>
+          <li>Use <strong>Export / Backup</strong> to download a CSV or backup file regularly.</li>
+        </ol>
+      </div>
+
+      <div class="card faq">
+        <h2>FAQ</h2>
+        <details><summary>Where is my data stored?</summary><p>In your account on the server database (SQLite). Your passwords are stored only as secure hashes, and you can only see your own expenses. Download backups regularly.</p></details>
+        <details><summary>Why is my dashboard empty?</summary><p>Every new account starts empty. Add your first expense from the Add Expense page.</p></details>
+        <details><summary>Do the charts need internet?</summary><p>Yes, Chart.js loads from a CDN, so charts need internet.</p></details>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
